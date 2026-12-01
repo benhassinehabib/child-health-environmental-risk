@@ -5,6 +5,23 @@
 **Programme:** MSc Computer Science Engineering  
 **Course:** Data Analysis
 
+> **Team project.** Originally developed by Team 5 for the Data Analysis course and published at
+> [Taoufik-louhz/Child_Health_Environmental_Risk_Project](https://github.com/Taoufik-louhz/Child_Health_Environmental_Risk_Project).
+> This copy keeps the full commit history.
+
+## Team
+
+- Taoufik Louhz
+- Esraa Naanoush
+- Mark Seif
+- Boubaker Rakrouki
+- Habib Iben Hassine
+
+### My contribution
+
+- Model validation pipeline (`src/model_validation.py`): validation of the regression models across alternative specifications
+- Validation results (`reports/team/model_validation_results.csv`) and model interpretation (`reports/team/model_interpretation.md`)
+
 ## Project overview
 
 This project explores how **ambient PM2.5 air pollution** and **access to drinking water** are associated with **under-five mortality** at the country-year level. It combines international datasets from UNICEF, the World Health Organization (WHO), and the WHO/UNICEF Joint Monitoring Programme (JMP).
